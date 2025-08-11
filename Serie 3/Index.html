@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora de Figuras</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Calculadora de Figuras Geométricas</h1>
+
+  <select id="opciones" onchange="mostrarFormulario()">
+    <option value="">Seleccione una opción</option>
+    <option value="cuadrado">Cuadrado</option>
+    <option value="rectangulo">Rectángulo</option>
+    <option value="triangulo">Triángulo</option>
+    <option value="esfera">Esfera</option>
+    <option value="vector">Vector (números inversos)</option>
+  </select>
+
+  <div id="formulario"></div>
+  <div id="resultado"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
